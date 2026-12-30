@@ -61,6 +61,7 @@ These rules keep the site consistent. They apply to every visitor-facing string:
 - Event description (`description.markdown`) is one sentence that stays true before and after the event **(tested)**:
   - `London.js hosted by <host> on <Weekday D Month YYYY>, with <number in words> JavaScript talks.`
   - When a sponsor is not the host: `London.js hosted by <host> and sponsored by <sponsor> on ...`.
+  - Archive nights before the 2022 rename open with the meetup's name at the time: `React London BYOP (now London.js), hosted by <host> on ...`, or `React London BYOP (now London.js), held online on ...`.
   - One talk: `with one JavaScript talk.`
   - Before the line-up is set: `with talks to be announced.`
   - The weekday and the number of talks must match the event data **(tested)**.
@@ -76,10 +77,9 @@ These rules keep the site consistent. They apply to every visitor-facing string:
 - External links open in a new tab and carry the hidden text `(opens in a new tab)`.
 - One main call to action per section.
 - Standard calls to action **(tested)**:
-  - `Join London.js on Meetup.com` links to the group, in the header too.
+  - `Join London.js on Meetup.com` links to the group, in the header and on the Events page.
   - `Register for our next event on Meetup.com` links to the next event's Meetup.com page. Use it only when an event is listed and its file has a `meetupUrl`. An upcoming event file may leave `meetupUrl` out until its Meetup.com listing exists; until then its text must not ask readers to register.
   - `Explore our events on Meetup.com` takes its place when no event is listed, and links to the group's events page. `src/lib/nextEventCall.ts` picks between the two.
-  - `Explore earlier London.js events on Meetup.com` links to the group, from the Events page.
   - `Register for this event on Meetup.com` is the button on an upcoming event's own page.
   - `View this event on Meetup.com` is the button on a past event's page.
   - `Explore ...` for links round the site and `Read our blog posts`.
