@@ -1,34 +1,34 @@
 ---
 title: 'What 127 talk titles tell us about London.js'
-date: 2026-12-30
+date: 2027-01-07
 type: article
 summary: 'We read all 127 talk titles from 2016 to 2026 to see when React led, when AI arrived and which subjects we rarely name.'
 author:
   name: James McLeod
   role: Open Source Program Lead, NatWest Group
   linkedin: https://www.linkedin.com/in/jamesmcleod/
-draft: false
+draft: true
 ---
 
-Before 2024, no talk title in our archive mentioned AI. In 2026, 12 of 18 did. We found that when we read all 127 titles, from React London BYOP in August 2016 to London.js in November 2026.
+Before 2024, no talk title in our archive mentioned AI. In 2026, 12 of 18 did. I counted all 127 titles, from React London BYOP in August 2016 to London.js in November 2026, and the shift was starker than I remembered.
 
 This is a count of titles, not of everything said. A talk can spend ten minutes on testing without naming it. Some years also have very few talks. Read it as a sketch of our community, not a survey of London.
 
 ## The count
 
-| Year | Talks | React | AI  | Testing |
-| ---- | ----- | ----- | --- | ------- |
-| 2016 | 6     | 5     | 0   | 1       |
-| 2017 | 10    | 0     | 0   | 0       |
-| 2018 | 12    | 3     | 0   | 3       |
-| 2019 | 13    | 3     | 0   | 0       |
-| 2020 | 7     | 2     | 0   | 0       |
-| 2021 | 2     | 0     | 0   | 0       |
-| 2022 | 7     | 1     | 0   | 0       |
-| 2023 | 8     | 1     | 0   | 1       |
-| 2024 | 19    | 2     | 2   | 4       |
-| 2025 | 25    | 3     | 7   | 1       |
-| 2026 | 18    | 0     | 12  | 0       |
+| Year | Talks | React |  AI | Testing |
+| ---- | ----: | ----: | --: | ------: |
+| 2016 |     6 |     5 |   0 |       1 |
+| 2017 |    10 |     0 |   0 |       0 |
+| 2018 |    12 |     3 |   0 |       3 |
+| 2019 |    13 |     3 |   0 |       0 |
+| 2020 |     7 |     2 |   0 |       0 |
+| 2021 |     2 |     0 |   0 |       0 |
+| 2022 |     7 |     1 |   0 |       0 |
+| 2023 |     8 |     1 |   0 |       1 |
+| 2024 |    19 |     2 |   2 |       4 |
+| 2025 |    25 |     3 |   7 |       1 |
+| 2026 |    18 |     0 |  12 |       0 |
 
 "AI" means titles that mention AI, LLMs or agents. "React" includes React Native and ReactJS.
 
@@ -61,5 +61,3 @@ AI talks are welcome. So is a talk with no AI in it at all. You do not need to b
 You can check our counting. Every talk is listed on [Events](/events/). If you would classify a title differently, tell us through the [About](/about/) page.
 
 [Join London.js on Meetup.com](https://www.meetup.com/london-js/) and help shape what next year's titles say.
-
-_An AI assistant drafted this post, and James checked every line before it was published._

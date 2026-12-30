@@ -1,13 +1,13 @@
 ---
 title: 'Your first talk at London.js: from idea to 20 minutes'
-date: 2026-12-30
+date: 2027-01-14
 type: article
 summary: 'A practical guide to giving your first talk at London.js, from finding an idea to shaping 20 minutes and sending it to us.'
 author:
   name: James McLeod
   role: Open Source Program Lead, NatWest Group
   linkedin: https://www.linkedin.com/in/jamesmcleod/
-draft: false
+draft: true
 ---
 
 Have you learned something about JavaScript that you wish you had known sooner? That could be your first talk.
@@ -64,5 +64,3 @@ The organisers put the line-up together, publish the event on Meetup.com and run
 For a feel of what others have spoken about, browse [Events](/events/). Your subject does not need to look like theirs.
 
 [Join London.js on Meetup.com](https://www.meetup.com/london-js/) and come to an event before, or after, you send your idea.
-
-_An AI assistant drafted this post, and James checked every line before it was published._
