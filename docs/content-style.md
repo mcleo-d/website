@@ -57,6 +57,10 @@ Every page shares with its own title, description and image. A blog post uses it
 
 The share button shares the page's canonical link, with no query, or the site address on the 404 page. It uses the browser's own share sheet where there is one, and otherwise copies the link and says so in words. We use no share widgets, because they add third-party scripts, trackers and share counts that visitors did not ask for. Each photo has its own page, titled `Photo N of M from <event title>, <D Month YYYY> | London.js`, or `Photo N of M from the London.js gallery | London.js` when it has no event. Keep that format, because every page title must stay unique **(tested)**.
 
+### Analytics
+
+Visit counting runs only on `london.js.org`, through the pinned copy of GoatCounter's `count.js` in `public/js/count.js` **(tested)**. It sets no cookies. Keep link click names such as `meetup-register`, `speak` and `host` stable, so reports compare over time. No event may send names, emails or free text. The Privacy page explains all of this to visitors.
+
 ## 6. Headings
 
 - Sentence case: `Meet the organisers`, not `Meet The Organisers`.

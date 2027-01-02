@@ -7,7 +7,14 @@ export default [
   ...tseslint.configs.recommended,
   ...astro.configs.recommended,
   {
-    ignores: ['dist/', '.astro/', 'node_modules/', '.cache/', 'test-cache.js'],
+    ignores: [
+      'dist/',
+      '.astro/',
+      'node_modules/',
+      '.cache/',
+      'test-cache.js',
+      'public/js/count.js',
+    ],
   },
   {
     files: ['**/*.test.ts', '**/*.test.tsx', '**/*.spec.ts'],

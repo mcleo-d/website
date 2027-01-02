@@ -45,6 +45,8 @@ const rule = 'border-t border-brand-rule-on-ink pt-4';
       <p class="mt-1 text-brand-mute-on-ink">We announce every new event on Meetup.com first.</p>
       <Button
         href={links.meetupGroup}
+        data-goatcounter-click="meetup-register"
+        data-goatcounter-title="Join London.js on Meetup.com"
         external
         variant={eventLeads ? 'secondary' : 'primary'}
         class={`mt-3 ${onSurface}`}
@@ -86,7 +88,12 @@ const rule = 'border-t border-brand-rule-on-ink pt-4';
         <p class="mt-1 text-brand-mute-on-ink">
           Talks are about 20 minutes. First-time speakers are welcome.
         </p>
-        <a href="/speak/" class={textLink}>
+        <a
+          href="/speak/"
+          class={textLink}
+          data-goatcounter-click="speak"
+          data-goatcounter-title="Speak at London.js"
+        >
           Give a talk at London.js
           <Arrow />
         </a>
@@ -99,7 +106,12 @@ const rule = 'border-t border-brand-rule-on-ink pt-4';
         <p class="mt-1 text-brand-mute-on-ink">
           Offer a venue, or sponsor an event at someone else's venue.
         </p>
-        <a href="/host/" class={textLink}>
+        <a
+          href="/host/"
+          class={textLink}
+          data-goatcounter-click="host"
+          data-goatcounter-title="Host or sponsor London.js"
+        >
           Host or sponsor London.js
           <Arrow />
         </a>
