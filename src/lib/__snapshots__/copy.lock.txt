@@ -264,9 +264,8 @@ https://www.goatcounter.com/privacy
 Turning counting off
 Ad and tracker blockers stop the count. You can also open
 london.js.org/#toggle-goatcounter
-to stop counting
-your visits in that browser. That stores one small setting in your browser to remember
-your choice.
+to stop counting your visits in that browser. That stores one small setting in your
+browser to remember your choice.
 Photos
 If you appear in a photo and want it removed, see the
 About
