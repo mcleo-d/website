@@ -43,12 +43,22 @@ const newTab = { target: '_blank', rel: 'noopener noreferrer' };
             </li>
           )}
           <li>
-            <a href="/speak/" class={linkClass}>
+            <a
+              href="/speak/"
+              class={linkClass}
+              data-goatcounter-click="speak"
+              data-goatcounter-title="Speak at London.js"
+            >
               Speak
             </a>
           </li>
           <li>
-            <a href="/host/" class={linkClass}>
+            <a
+              href="/host/"
+              class={linkClass}
+              data-goatcounter-click="host"
+              data-goatcounter-title="Host or sponsor London.js"
+            >
               Host
             </a>
           </li>
@@ -63,6 +73,11 @@ const newTab = { target: '_blank', rel: 'noopener noreferrer' };
             </a>
           </li>
           <li>
+            <a href="/privacy/" class={linkClass}>
+              Privacy
+            </a>
+          </li>
+          <li>
             <a href="https://github.com/londonjs" class={linkClass} {...newTab}>
               GitHub<span class="sr-only"> (opens in a new tab)</span>
             </a>
@@ -73,7 +88,13 @@ const newTab = { target: '_blank', rel: 'noopener noreferrer' };
             </a>
           </li>
           <li>
-            <a href={links.meetupGroup} class={linkClass} {...newTab}>
+            <a
+              href={links.meetupGroup}
+              class={linkClass}
+              data-goatcounter-click="meetup-register"
+              data-goatcounter-title="Join London.js on Meetup.com"
+              {...newTab}
+            >
               Meetup.com<span class="sr-only"> (opens in a new tab)</span>
             </a>
           </li>

@@ -63,7 +63,14 @@ const inline = 'font-semibold text-brand-yellow underline underline-offset-4';
         Since the relaunch, London.js has received more than {moreThan(stats.rsvpsSinceRelaunch)}{' '}
         registrations. Across all our events, members rate London.js {stats.rating} out of 5 from{' '}
         {stats.ratings} ratings on{' '}
-        <a href={links.meetupGroup} target="_blank" rel="noopener noreferrer" class={inline}>
+        <a
+          href={links.meetupGroup}
+          data-goatcounter-click="meetup-register"
+          data-goatcounter-title="Join London.js on Meetup.com"
+          target="_blank"
+          rel="noopener noreferrer"
+          class={inline}
+        >
           Meetup.com<span class="sr-only"> (opens in a new tab)</span>
         </a>
         .
@@ -159,7 +166,14 @@ const inline = 'font-semibold text-brand-yellow underline underline-offset-4';
           </h2>
           <p class="mt-4 text-lg max-w-prose">
             We put the line-up together, publish each event on{' '}
-            <a href={links.meetupGroup} target="_blank" rel="noopener noreferrer" class={inline}>
+            <a
+              href={links.meetupGroup}
+              data-goatcounter-click="meetup-register"
+              data-goatcounter-title="Join London.js on Meetup.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              class={inline}
+            >
               Meetup.com<span class="sr-only"> (opens in a new tab)</span>
             </a>{' '}
             and run it.
@@ -195,7 +209,13 @@ const inline = 'font-semibold text-brand-yellow underline underline-offset-4';
             <Button href={links.linkedin} external>
               Message us on LinkedIn
             </Button>
-            <Button href={links.meetupGroup} variant="secondary" external>
+            <Button
+              href={links.meetupGroup}
+              variant="secondary"
+              external
+              data-goatcounter-click="meetup-register"
+              data-goatcounter-title="Join London.js on Meetup.com"
+            >
               Message us on Meetup.com
             </Button>
           </div>

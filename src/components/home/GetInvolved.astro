@@ -8,12 +8,16 @@ const ways = [
     body: 'Have something to share about JavaScript? Talks are about 20 minutes. First-time speakers are welcome.',
     action: 'Explore speaking at London.js',
     href: '/speak/',
+    click: 'speak',
+    clickTitle: 'Speak at London.js',
   },
   {
     title: 'Host or sponsor a London.js event',
     body: 'Have a room for 100 or more people? Host an event. No room? Sponsor an event at another venue.',
     action: 'Explore hosting or sponsoring London.js',
     href: '/host/',
+    click: 'host',
+    clickTitle: 'Host or sponsor London.js',
   },
 ];
 ---
@@ -32,6 +36,8 @@ const ways = [
             <p class="mt-2 text-lg text-brand-mute-on-ink">{way.body}</p>
             <a
               href={way.href}
+              data-goatcounter-click={way.click}
+              data-goatcounter-title={way.clickTitle}
               class="mt-4 inline-flex items-center gap-2 min-h-11 font-semibold text-brand-yellow underline underline-offset-4"
             >
               {way.action}

@@ -68,8 +68,11 @@ About the meetup | London.js
 About London.js, a JavaScript meetup in London since 2016. Talks for the tech-curious and anyone working with or learning JavaScript.
 What happens at London.js
 The London.js story
+Join London.js on Meetup.com
 Who is London.js for?
 First time at London.js?
+Join London.js on Meetup.com
+Join London.js on Meetup.com
 ## src/pages/blog/[slug].astro
 &middot;
 By
@@ -164,6 +167,7 @@ No date yet.
 Past events
 Upcoming and past events | London.js
 London.js events since August 2016, when the meetup was React London BYOP, with their talks, speakers and hosts.
+Join London.js on Meetup.com
 No past events to show yet.
 ## src/pages/gallery/[...page].astro
 // gallery
@@ -234,9 +238,45 @@ Message us on LinkedIn
 Message us on Meetup.com
 Host or sponsor an event | London.js
 Host or sponsor a London.js event. Offer a venue for JavaScript talks, or sponsor an event at another venue. We handle the line-up and the listing.
+Join London.js on Meetup.com
 ## src/pages/index.astro
 London.js | JavaScript meetup in London
 London.js is a JavaScript meetup in London, running since 2016. Talks for anyone working with or learning JavaScript. Join London.js on Meetup.com.
+## src/pages/privacy.astro
+// privacy
+Privacy
+London.js is run by volunteers. This page explains what this website collects when you
+visit it.
+What we count
+We use GoatCounter to count visits. It tells us which pages people read and which sites
+sent them here. It also gives us the country, browser, screen size and language, and
+when someone clicks a link to Meetup.com, to speak or to host.
+What we do not collect
+GoatCounter sets no cookies. It does not build a profile of you or follow you to other
+sites. We cannot tell who you are from these counts.
+Who holds the counts
+GoatCounter is open-source software, and
+goatcounter.com
+(opens in a new tab)
+holds the counts for us. Its privacy policy is at
+https://www.goatcounter.com/privacy
+(opens in a new tab)
+Turning counting off
+Ad and tracker blockers stop the count. You can also open
+london.js.org/#toggle-goatcounter
+to stop counting your visits in that browser. That stores one small setting in your
+browser to remember your choice.
+Photos
+If you appear in a photo and want it removed, see the
+About
+page.
+Questions
+Contact the organisers through the London.js Meetup.com group.
+Last updated:
+Saturday 2 January 2027
+Privacy | London.js
+What the London.js website counts when you visit, what it does not collect, and how to stop your visits being counted.
+How this website counts visits
 ## src/pages/speak.astro
 // speak
 Give a talk at London.js
@@ -271,6 +311,7 @@ Message us on LinkedIn
 Message us on Meetup.com
 Give a talk | London.js
 Give a talk of about 20 minutes at London.js, a JavaScript meetup in London. First-time speakers are welcome. Send a title and a short summary.
+Join London.js on Meetup.com
 ## src/components/about/AboutCard.astro
 ## src/components/about/OrganiserCard.astro
 LinkedIn
@@ -337,9 +378,11 @@ Get involved
 Give a talk at London.js
 Have something to share about JavaScript? Talks are about 20 minutes. First-time speakers are welcome.
 Explore speaking at London.js
+Speak at London.js
 Host or sponsor a London.js event
 Have a room for 100 or more people? Host an event. No room? Sponsor an event at another venue.
 Explore hosting or sponsoring London.js
+Host or sponsor London.js
 ## src/components/home/Hero.astro
 London.js
 Learn, Share, Use JavaScript.
@@ -361,6 +404,7 @@ Explore our past events
 &middot;
 Explore this event
 EEEE d MMMM yyyy
+Join London.js on Meetup.com
 ## src/components/home/LatestPosts.astro
 // from_the_blog
 From the blog
@@ -396,6 +440,7 @@ Speak
 Host
 About
 Code of Conduct
+Privacy
 GitHub
 (opens in a new tab)
 LinkedIn
@@ -403,6 +448,9 @@ LinkedIn
 Meetup.com
 (opens in a new tab)
 Share this page
+Speak at London.js
+Host or sponsor London.js
+Join London.js on Meetup.com
 ## src/components/layout/Header/Header.astro
 London.js
 members on Meetup.com
@@ -418,6 +466,9 @@ Host
 About
 Join London.js on Meetup.com
 (opens in a new tab)
+Speak at London.js
+Host or sponsor London.js
+Join London.js on Meetup.com
 London.js on GitHub (opens in a new tab)
 London.js on LinkedIn (opens in a new tab)
 ## src/components/maps/Map.astro
@@ -425,6 +476,7 @@ Open in OpenStreetMap
 (opens in a new tab)
 ## src/components/promo/PromoBar.astro
 Join London.js
+Join London.js on Meetup.com
 Join London.js on Meetup.com
 ## src/components/promo/PromoPanel.astro
 // take_part
@@ -441,6 +493,9 @@ Host or sponsor an event
 Offer a venue, or sponsor an event at someone else's venue.
 Host or sponsor London.js
 EEEE d MMMM yyyy
+Join London.js on Meetup.com
+Speak at London.js
+Host or sponsor London.js
 ## src/components/promo/WithPromo.astro
 ## src/components/sponsors/Sponsors.astro
 (opens in a new tab)
