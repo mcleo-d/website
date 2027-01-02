@@ -5,9 +5,18 @@ export interface Props {
   external?: boolean;
   size?: 'sm' | 'md' | 'lg';
   class?: string;
+  'data-goatcounter-click'?: string;
+  'data-goatcounter-title'?: string;
 }
 
-const { variant = 'primary', href, external, size = 'md', class: className } = Astro.props;
+const {
+  variant = 'primary',
+  href,
+  external,
+  size = 'md',
+  class: className,
+  ...linkAttributes
+} = Astro.props;
 
 const baseStyles =
   'inline-flex items-center justify-center gap-2 min-h-11 rounded-xl font-semibold transition-colors';
@@ -30,7 +39,7 @@ const externalProps = external ? { target: '_blank', rel: 'noopener noreferrer' 
 ---
 
 {href ? (
-  <a href={href} class={classes} {...externalProps}>
+  <a href={href} class={classes} {...externalProps} {...linkAttributes}>
     <slot />
     {external && <span class="sr-only"> (opens in a new tab)</span>}
   </a>

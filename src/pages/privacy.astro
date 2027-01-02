@@ -1,0 +1,79 @@
+---
+import Base from '@/layouts/Base.astro';
+import Container from '@/components/common/Container.astro';
+
+const lastUpdated = 'Saturday 2 January 2027';
+---
+
+<Base
+  title="Privacy | London.js"
+  description="What the London.js website counts when you visit, what it does not collect, and how to stop your visits being counted."
+  flush
+>
+  <section class="border-b border-brand-rule-on-ink" aria-labelledby="privacy-title">
+    <Container>
+      <div class="py-10 md:py-14">
+        <p class="kicker text-brand-yellow">// privacy</p>
+        <h1 id="privacy-title" class="mt-2 text-4xl md:text-5xl font-bold tracking-tight">
+          Privacy
+        </h1>
+        <p class="mt-4 max-w-prose text-lg">
+          London.js is run by volunteers. This page explains what this website collects when you
+          visit it.
+        </p>
+      </div>
+    </Container>
+  </section>
+
+  <section aria-label="How this website counts visits">
+    <Container>
+      <div class="py-10 md:py-14">
+        <div class="rounded-xl bg-brand-cream text-brand-ink break-words p-6 md:p-10 prose md:prose-lg max-w-none prose-headings:text-brand-ink prose-p:text-brand-ink prose-strong:text-brand-ink prose-a:text-brand-ink prose-a:underline prose-a:underline-offset-4">
+          <h2>What we count</h2>
+          <p>
+            We use GoatCounter to count visits. It tells us which pages people read and which sites
+            sent them here. It also gives us the country, browser, screen size and language, and
+            when someone clicks a link to Meetup.com, to speak or to host.
+          </p>
+
+          <h2>What we do not collect</h2>
+          <p>
+            GoatCounter sets no cookies. It does not build a profile of you or follow you to other
+            sites. We cannot tell who you are from these counts.
+          </p>
+
+          <h2>Who holds the counts</h2>
+          <p>
+            GoatCounter is open-source software, and{' '}
+            <a href="https://www.goatcounter.com" target="_blank" rel="noopener noreferrer">
+              goatcounter.com<span class="sr-only"> (opens in a new tab)</span>
+            </a>{' '}
+            holds the counts for us. Its privacy policy is at{' '}
+            <a href="https://www.goatcounter.com/privacy" target="_blank" rel="noopener noreferrer">
+              https://www.goatcounter.com/privacy<span class="sr-only"> (opens in a new tab)</span>
+            </a>
+            .
+          </p>
+
+          <h2>Turning counting off</h2>
+          <p>
+            Ad and tracker blockers stop the count. You can also open{' '}
+            <a href="/#toggle-goatcounter">london.js.org/#toggle-goatcounter</a> to stop counting
+            your visits in that browser. That stores one small setting in your browser to remember
+            your choice.
+          </p>
+
+          <h2>Photos</h2>
+          <p>
+            If you appear in a photo and want it removed, see the <a href="/about/">About</a> page.
+          </p>
+
+          <h2>Questions</h2>
+          <p>Contact the organisers through the London.js Meetup.com group.</p>
+
+          <p>Last updated: {lastUpdated}</p>
+        </div>
+      </div>
+    </Container>
+  </section>
+</Base>

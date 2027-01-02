@@ -22,6 +22,12 @@ for (const url of builtPages()) {
           ?.getAttribute('content') ?? ''
     );
     expect.soft(meta, `${url}: no Content-Security-Policy meta tag`).toContain("object-src 'none'");
+    for (const directive of ['connect-src', 'img-src']) {
+      const sources = meta.split(';').find((part) => part.trim().startsWith(`${directive} `));
+      expect
+        .soft(sources, `${url}: ${directive} lacks the GoatCounter host`)
+        .toContain('https://londonjs.goatcounter.com');
+    }
 
     const tile = page.locator('.photo-tile a').first();
     if ((await tile.count()) > 0) {
